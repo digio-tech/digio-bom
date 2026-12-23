@@ -1,8 +1,8 @@
-## Digio Module versions 
+## Digio Module versions  ![Monthly Downloads](https://jitpack.io/v/digio-tech/digio-bom/month.svg)
 
 **Version Mapping**
 
-Bom version - 1.0.86
+Bom version - 1.0.94
 ``` 
     com.github.digio-tech:gateway                                                   v5.1.24
     com.github.digio-tech:protean-esign                                             v3.12

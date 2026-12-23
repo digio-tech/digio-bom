@@ -3,14 +3,14 @@
   <modelVersion>4.0.0</modelVersion>
   <groupId>com.digio.sdk</groupId>
   <artifactId>digio-bom</artifactId>
-  <version>1.0.93</version>
+  <version>1.0.94</version>
   <packaging>pom</packaging>
   <dependencyManagement>
     <dependencies>
       <dependency>
         <groupId>com.github.digio-tech</groupId>
         <artifactId>gateway</artifactId>
-        <version>v5.1.27</version>
+        <version>v5.1.28</version>
       </dependency>
       <dependency>
         <groupId>com.github.digio-tech</groupId>
@@ -272,6 +272,16 @@
             <groupId>com.github.digio-tech</groupId>
             <artifactId>digio_eKyc</artifactId>
             <version>v1.0.2</version>
+        </dependency>
+        <dependency>
+            <groupId>androidx.webkit</groupId>
+            <artifactId>webkit</artifactId>
+            <version>1.11.0</version>
+        </dependency>
+        <dependency>
+            <groupId>com.google.android.gms</groupId>
+            <artifactId>play-services-auth-api-phone</artifactId>
+            <version>18.1.0</version>
         </dependency>
     </dependencies>
   </dependencyManagement>
